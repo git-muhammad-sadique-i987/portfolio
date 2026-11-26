@@ -1,0 +1,104 @@
+/* Brand tokens from the VI guide (brand-tokens.md in the vault). Contrast rules that bind:
+   amber is never text on a light background, and brand blue is never body text or an inline link. */
+:root {
+  --navy: #002145;
+  --blue: #027cff;
+  --amber: #f9a318;
+  --ink: #22303f;
+  --muted: #56687d;
+  --muted-on-navy: #9fb3c8;
+  --link: #1c6fc4;
+  --surface: #eef4fb;
+  --rule: #e3e8ef;
+  --heading: "Montserrat", "Segoe UI", Arial, sans-serif;
+  --body: "Source Sans 3", "Segoe UI", Roboto, Arial, sans-serif;
+  --max: 1080px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+a { color: var(--link); }
+a:hover { text-decoration-thickness: 2px; }
+
+h1, h2, h3 { font-family: var(--heading); color: var(--navy); line-height: 1.25; margin: 0 0 0.5em; }
+h2 { font-size: 1.6rem; }
+h3 { font-size: 1.1rem; }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 16px; top: 16px; background: #fff; padding: 8px 12px; z-index: 10; }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 16px; }
+
+/* Header and hero on navy */
+.hero { background: var(--navy); color: #ffffff; }
+.nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; flex-wrap: wrap; }
+.nav .brand { font-family: var(--heading); font-weight: 700; color: #ffffff; text-decoration: none; font-size: 1.05rem; }
+.nav ul { display: flex; gap: 20px; list-style: none; margin: 0; padding: 0; flex-wrap: wrap; }
+.nav a { color: #ffffff; text-decoration: none; font-family: var(--heading); font-weight: 600; font-size: 0.9rem; }
+.nav a:hover { color: var(--amber); }
+
+.hero-body { padding: 56px 0 64px; }
+.hero-body .rule { width: 56px; height: 4px; background: var(--amber); margin-bottom: 20px; }
+.hero h1 { color: #ffffff; font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 8px; }
+.hero .headline { font-family: var(--heading); font-weight: 600; color: var(--amber); font-size: clamp(1.05rem, 2.4vw, 1.35rem); margin: 0 0 20px; }
+.hero .summary { max-width: 720px; color: #ffffff; margin: 0 0 12px; }
+.hero .availability { color: var(--muted-on-navy); margin: 0 0 28px; }
+
+.buttons { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn { display: inline-block; padding: 12px 20px; border-radius: 6px; font-family: var(--heading); font-weight: 600; font-size: 0.95rem; text-decoration: none; }
+.btn-primary { background: var(--amber); color: var(--navy); }
+.btn-ghost { border: 2px solid #ffffff; color: #ffffff; }
+.btn:hover { filter: brightness(1.08); }
+
+/* Numbers strip */
+.numbers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 16px; padding: 32px 0; border-bottom: 1px solid var(--rule); }
+.numbers div { padding: 4px 0; }
+.numbers strong { display: block; font-family: var(--heading); font-size: 2rem; color: var(--navy); }
+.numbers span { color: var(--muted); font-size: 0.95rem; }
+
+section { padding: 48px 0; }
+section + section { border-top: 1px solid var(--rule); }
+.lead { color: var(--muted); margin: 0 0 24px; max-width: 760px; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 20px; }
+.card { border: 1px solid var(--rule); border-top: 4px solid var(--navy); border-radius: 8px; padding: 20px; display: flex; flex-direction: column; background: #ffffff; }
+.card .context { color: var(--muted); font-size: 0.9rem; margin: 0 0 8px; }
+.card p { margin: 0 0 16px; }
+.card .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: auto 0 14px; padding: 0; list-style: none; }
+.card .tags li { background: var(--surface); color: var(--navy); font-size: 0.8rem; padding: 3px 8px; border-radius: 4px; }
+.card a.more { font-weight: 600; }
+
+.note { background: var(--surface); border-left: 4px solid var(--navy); padding: 14px 18px; border-radius: 4px; margin: 24px 0 0; }
+
+.lab-note { color: var(--muted); font-size: 0.95rem; margin: 0 0 20px; }
+.labs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 24px; }
+.labs ul, .certs { margin: 0; padding-left: 20px; }
+.labs li, .certs li { margin-bottom: 6px; }
+
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 16px 24px; margin: 0; }
+.skills dt { font-family: var(--heading); font-weight: 600; color: var(--navy); }
+.skills dd { margin: 4px 0 0; color: var(--ink); }
+
+.contact { background: var(--navy); color: #ffffff; }
+.contact h2 { color: #ffffff; }
+.contact p { color: var(--muted-on-navy); max-width: 640px; }
+.contact a.btn-ghost { margin-top: 8px; }
+
+footer { background: var(--navy); color: var(--muted-on-navy); border-top: 1px solid rgba(255,255,255,0.12); font-size: 0.85rem; padding: 20px 0; }
+
+@media (max-width: 640px) {
+  .nav ul { gap: 14px; }
+  .hero-body { padding: 36px 0 44px; }
+  section { padding: 36px 0; }
+}
