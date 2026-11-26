@@ -49,6 +49,7 @@ h3 { font-size: 1.1rem; }
 .nav a:hover { color: var(--amber); }
 
 .hero-body { padding: 56px 0 64px; }
+.hero-body .portrait { display: block; width: 96px; height: 96px; border-radius: 50%; background: #ffffff; border: 3px solid #ffffff; object-fit: cover; margin-bottom: 24px; }
 .hero-body .rule { width: 56px; height: 4px; background: var(--amber); margin-bottom: 20px; }
 .hero h1 { color: #ffffff; font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 8px; }
 .hero .headline { font-family: var(--heading); font-weight: 600; color: var(--amber); font-size: clamp(1.05rem, 2.4vw, 1.35rem); margin: 0 0 20px; }

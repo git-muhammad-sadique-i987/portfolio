@@ -52,22 +52,22 @@ export const caseStudies: Item[] = [
 
 export const engagements: Item[] = [
   {
+    title: 'Shipping a Laravel Application to Production',
+    context: 'A government client in the maritime sector. Live since 2026',
+    text: 'As Deployment Engineer I run every release on a restricted VPS: a tag-based workflow, an atomic cutover with instant rollback, and runbooks for the development team.',
+    url: WIKI + 'Shipping-a-Laravel-Complaint-Management-System-to-Production',
+    tags: ['Linux', 'Deployment', 'Runbooks'],
+  },
+  {
     title: 'Nutanix AHV to Hyper-V Migration',
-    context: 'A private-sector client',
+    context: 'A private-sector client. In production',
     text: 'Oracle Linux ERP servers moved across hypervisors by hand in one weekend with qemu-img, and three different boot failures diagnosed on the way.',
     url: WIKI + 'Nutanix-AHV-to-Hyper-V-Oracle-Linux-Migration',
     tags: ['Nutanix', 'Hyper-V', 'Linux'],
   },
   {
-    title: 'Shipping a Laravel Application to Production',
-    context: 'A government client in the maritime sector',
-    text: 'A tag-based release workflow, an atomic cutover with layered rollback, and runbooks for the development team on a restricted VPS.',
-    url: WIKI + 'Shipping-a-Laravel-Complaint-Management-System-to-Production',
-    tags: ['Linux', 'Deployment', 'Runbooks'],
-  },
-  {
     title: 'Secure Remote Lab Access',
-    context: 'UET Peshawar',
+    context: 'UET Peshawar. Design and proof of concept',
     text: 'Two open-source designs for students to reach campus workstations from home, both built and tested, with a recommendation and the questions that decide it.',
     url: WIKI + 'UET-Peshawar-Secure-Remote-Lab-Access',
     tags: ['pfSense', 'OpenVPN', 'Guacamole'],
