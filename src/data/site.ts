@@ -112,7 +112,7 @@ export const certifications = [
   'AWS Certified Solutions Architect, Associate',
   'Microsoft Azure Administrator (AZ-104)',
   'VMware Certified Professional, Network Virtualization 2024',
-  'VMware Certified Professional, vSAN',
+  'VMware Certified Specialist, vSAN',
   'Nutanix Certified Professional, Multicloud Infrastructure',
   'Nutanix Certified Professional, Unified Storage',
   'Nutanix Certified Associate',
