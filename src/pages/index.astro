@@ -13,7 +13,6 @@ import {
       <nav class="nav" aria-label="Main">
         <a class="brand" href="#main">{person.name}</a>
         <ul>
-          <li><a href="#estate">Infrastructure</a></li>
           <li><a href="#work">Work</a></li>
           <li><a href="#labs">Labs</a></li>
           <li><a href="#skills">Skills</a></li>
@@ -49,24 +48,19 @@ import {
         ))}
       </div>
 
-      <section id="estate" aria-labelledby="estate-h">
-        <h2 id="estate-h">Virtualization at data centre scale</h2>
-        <p class="lead">{estate.lead}</p>
-        <div class="numbers estate-numbers">
-          {estate.stats.map((n) => (
-            <div><strong>{n.value}</strong><span>{n.label}</span></div>
-          ))}
-        </div>
-        <ul class="estate">{estate.points.map((p) => <li>{p}</li>)}</ul>
-      </section>
-
       <section id="work" aria-labelledby="work-h">
-        <h2 id="work-h">Production case studies</h2>
+        <h2 id="work-h">Production work</h2>
         <p class="lead">
-          A three-part series on network security work at a Ministry of Defence data centre. Site
+          Infrastructure and network security work at a Ministry of Defence data centre. Site
           names, addressing and production configuration are left out.
         </p>
         <div class="cards">
+          <article class="card feature">
+            <h3>{estate.title}</h3>
+            <p class="context">{estate.context}</p>
+            <p>{estate.text}</p>
+            <ul class="tags">{estate.tags.map((t) => <li>{t}</li>)}</ul>
+          </article>
           {caseStudies.map((c) => (
             <article class="card">
               <h3>{c.title}</h3>
