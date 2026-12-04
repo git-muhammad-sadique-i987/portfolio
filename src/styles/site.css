@@ -103,3 +103,5 @@ footer { background: var(--navy); color: var(--muted-on-navy); border-top: 1px s
   .hero-body { padding: 36px 0 44px; }
   section { padding: 36px 0; }
 }
+
+.nav a.switch { color: var(--amber); font-weight: 600; }
