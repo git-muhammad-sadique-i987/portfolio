@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import {
-  person, numbers, estate, caseStudies, engagements, current, data, labs, certifications, skills,
+  person, numbers, caseStudies, engagements, current, data, labs, certifications, skills,
 } from '../data/site';
 ---
 <Base
@@ -49,18 +49,12 @@ import {
       </div>
 
       <section id="work" aria-labelledby="work-h">
-        <h2 id="work-h">Production work</h2>
+        <h2 id="work-h">Production case studies</h2>
         <p class="lead">
-          Infrastructure and network security work at a Ministry of Defence data centre. Site
+          A three-part series on network security work at a Ministry of Defence data centre. Site
           names, addressing and production configuration are left out.
         </p>
         <div class="cards">
-          <article class="card feature">
-            <h3>{estate.title}</h3>
-            <p class="context">{estate.context}</p>
-            <p>{estate.text}</p>
-            <ul class="tags">{estate.tags.map((t) => <li>{t}</li>)}</ul>
-          </article>
           {caseStudies.map((c) => (
             <article class="card">
               <h3>{c.title}</h3>

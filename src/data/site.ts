@@ -19,22 +19,12 @@ export const person = {
 
 export const numbers = [
   { value: '12+', label: 'years in Ministry of Defence data centres' },
-  { value: '500+', label: 'virtual servers on 100+ ESXi hosts, vSAN and NSX' },
   { value: '456', label: 'edge firewalls and switches brought onto one security baseline' },
   { value: '100+', label: 'site-to-site VPNs on one clustered firewall' },
+  { value: '500+', label: 'virtual servers on vSphere, vSAN and NSX' },
 ];
 
-export type Item = { title: string; context?: string; text: string; url?: string; tags: string[] };
-
-export const estate: Item = {
-  title: 'Running a 500-VM VMware Estate',
-  context: 'Production, 2022 to present',
-  text:
-    'I operate vSphere on more than 100 ESXi hosts at 85% average utilisation. Storage policies ' +
-    'reclaimed a third of the all-flash vSAN, 300+ VMs moved onto NSX with micro-segmentation, ' +
-    'and 50+ hosts joined the enterprise PKI.',
-  tags: ['vSphere', 'vSAN', 'NSX'],
-};
+export type Item = { title: string; context?: string; text: string; url: string; tags: string[] };
 
 export const caseStudies: Item[] = [
   {

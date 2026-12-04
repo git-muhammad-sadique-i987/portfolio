@@ -103,7 +103,3 @@ footer { background: var(--navy); color: var(--muted-on-navy); border-top: 1px s
   .hero-body { padding: 36px 0 44px; }
   section { padding: 36px 0; }
 }
-
-.card.feature { grid-column: 1 / -1; border-top-color: var(--amber, #f9a318); }
-.card.feature p { max-width: 760px; }
-.card.feature .tags { margin-bottom: 0; }
