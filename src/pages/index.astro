@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import {
-  person, numbers, caseStudies, engagements, current, data, labs, certifications, skills,
+  person, numbers, estate, caseStudies, engagements, current, data, labs, certifications, skills,
 } from '../data/site';
 ---
 <Base
@@ -13,6 +13,7 @@ import {
       <nav class="nav" aria-label="Main">
         <a class="brand" href="#main">{person.name}</a>
         <ul>
+          <li><a href="#estate">Infrastructure</a></li>
           <li><a href="#work">Work</a></li>
           <li><a href="#labs">Labs</a></li>
           <li><a href="#skills">Skills</a></li>
@@ -47,6 +48,17 @@ import {
           <div><strong>{n.value}</strong><span>{n.label}</span></div>
         ))}
       </div>
+
+      <section id="estate" aria-labelledby="estate-h">
+        <h2 id="estate-h">Virtualization at data centre scale</h2>
+        <p class="lead">{estate.lead}</p>
+        <div class="numbers estate-numbers">
+          {estate.stats.map((n) => (
+            <div><strong>{n.value}</strong><span>{n.label}</span></div>
+          ))}
+        </div>
+        <ul class="estate">{estate.points.map((p) => <li>{p}</li>)}</ul>
+      </section>
 
       <section id="work" aria-labelledby="work-h">
         <h2 id="work-h">Production case studies</h2>

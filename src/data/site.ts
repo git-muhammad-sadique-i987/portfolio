@@ -21,8 +21,28 @@ export const numbers = [
   { value: '12+', label: 'years in Ministry of Defence data centres' },
   { value: '456', label: 'edge firewalls and switches brought onto one security baseline' },
   { value: '100+', label: 'site-to-site VPNs on one clustered firewall' },
-  { value: '500+', label: 'virtual servers on vSphere, vSAN and NSX' },
+  { value: '100+', label: 'ESXi hosts running 500+ virtual servers' },
 ];
+
+export const estate = {
+  lead:
+    'The VMware platform I operate at a Ministry of Defence data centre carries production services for a whole region. ' +
+    'These figures come from that estate. Hostnames, addressing and ' +
+    'configuration are left out.',
+  stats: [
+    { value: '100+', label: 'ESXi 6.7 and 7.0 hosts with HA and DRS' },
+    { value: '500+', label: 'virtual servers in production' },
+    { value: '85%+', label: 'average host utilisation, kept balanced with DRS' },
+    { value: '300+', label: 'VMs moved from VLANs to NSX overlay segments' },
+  ],
+  points: [
+    'All-flash vSAN, where RAID-1, RAID-5/6 erasure coding and FTT=0 storage policies, applied by workload criticality, reclaimed about a third of the capacity without weakening redundancy for critical systems.',
+    'NSX distributed firewall micro-segmentation on the migrated workloads, so traffic between servers is filtered as tightly as traffic from outside.',
+    'More than 50 vCenter and ESXi hosts brought onto the enterprise PKI by making VMCA a subordinate CA of Active Directory Certificate Services, cutting certificate renewal time by about 90%.',
+    'Recovery of an application estate whose vCenter no longer existed: its network layout rebuilt from host caches, orphaned distributed switches removed, a new vCenter deployed and six or seven standalone hosts consolidated onto three.',
+    'Beyond VMware: Nutanix AHV and Microsoft Hyper-V, including a weekend Nutanix to Hyper-V migration of production ERP servers for a client.',
+  ],
+};
 
 export type Item = { title: string; context?: string; text: string; url: string; tags: string[] };
 

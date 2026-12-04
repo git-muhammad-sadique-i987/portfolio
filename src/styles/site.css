@@ -103,3 +103,7 @@ footer { background: var(--navy); color: var(--muted-on-navy); border-top: 1px s
   .hero-body { padding: 36px 0 44px; }
   section { padding: 36px 0; }
 }
+
+.estate-numbers { padding: 0 0 24px; }
+.estate { margin: 0; padding-left: 20px; max-width: 860px; }
+.estate li { margin-bottom: 10px; }
