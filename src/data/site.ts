@@ -53,8 +53,8 @@ export const caseStudies: Item[] = [
 export const engagements: Item[] = [
   {
     title: 'Shipping a Laravel Application to Production',
-    context: 'A government client in the maritime sector. Live since 2026',
-    text: 'As Deployment Engineer I run every release on a restricted VPS: a tag-based workflow, an atomic cutover with instant rollback, and runbooks for the development team.',
+    context: 'A public-sector client. Live since 2026',
+    text: 'As Deployment Engineer I run every release on a restricted server: a tag-based workflow, an atomic cutover with instant rollback, and runbooks for the development team.',
     url: WIKI + 'Shipping-a-Laravel-Complaint-Management-System-to-Production',
     tags: ['Linux', 'Deployment', 'Runbooks'],
   },
