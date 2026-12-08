@@ -21,7 +21,7 @@ export const numbers = [
   { value: '12+', label: 'years in Ministry of Defence data centres' },
   { value: '456', label: 'edge firewalls and switches brought onto one security baseline' },
   { value: '100+', label: 'site-to-site VPNs on one clustered firewall' },
-  { value: '500+', label: 'virtual servers on vSphere, vSAN and NSX' },
+  { value: '3', label: 'firewall and switch vendors under one security baseline' },
 ];
 
 export type Item = { title: string; context?: string; text: string; url: string; tags: string[] };
@@ -29,21 +29,21 @@ export type Item = { title: string; context?: string; text: string; url: string;
 export const caseStudies: Item[] = [
   {
     title: 'Hardening 456 Edge Devices',
-    context: 'Production, 2022 to 2024',
+    context: 'Production case study',
     text: 'One layered security baseline across Juniper, Huawei and Cisco-style devices, rolled out site by site and checked from the centre.',
     url: WIKI + 'Hardening-456-Edge-Devices-A-Layered-Security-Programme',
     tags: ['Network security', 'Juniper', 'Huawei'],
   },
   {
     title: 'One Login Path for Three Vendors',
-    context: 'Production, 2022 to 2024',
-    text: 'Central authentication, role-based access and command accounting with TACACS+ on RHEL 8, synchronised with Active Directory.',
+    context: 'Production case study',
+    text: 'Central authentication, role-based access and command accounting with TACACS+ across Juniper, Huawei and IOS-style devices.',
     url: WIKI + 'One-Login-Path-for-Three-Vendors-Centralised-AAA-with-TACACS',
-    tags: ['TACACS+', 'AAA', 'RHEL'],
+    tags: ['TACACS+', 'AAA', 'Linux'],
   },
   {
     title: 'When One Firewall Carries Every Site',
-    context: 'Production, 2022 to 2024',
+    context: 'Production case study',
     text: 'Clustering the aggregation firewall that carried more than a hundred site VPNs, and proving the DR plan in a live exercise.',
     url: WIKI + 'When-One-Firewall-Carries-Every-Site-Firewall-HA-VPN-and-DR-BCP',
     tags: ['High availability', 'IPsec VPN', 'DR'],
