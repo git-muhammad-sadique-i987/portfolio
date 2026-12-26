@@ -11,7 +11,7 @@ export const person = {
     'the virtualization platform and the facility that keeps both running. I harden networks, ' +
     'centralise access, remove single points of failure and migrate workloads between platforms, ' +
     'and I write up how each piece of work was done.',
-  availability: 'Available for remote work and consulting engagements.',
+  availability: 'Available for remote work and consulting engagements',
   linkedin: 'https://www.linkedin.com/in/muhammad-sadique-i987/',
   github: 'https://github.com/git-muhammad-sadique-i987',
   wiki: WIKI + 'Welcome-to-My-GitHub-Wiki',

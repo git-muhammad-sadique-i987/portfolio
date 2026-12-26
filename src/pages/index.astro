@@ -11,7 +11,7 @@ import {
   <header class="hero">
     <div class="wrap">
       <nav class="nav" aria-label="Main">
-        <a class="brand" href="#main">{person.name}</a>
+        <a class="status" href="#contact">{person.availability}</a>
         <ul>
           <li><a href="#work">Work</a></li>
           <li><a href="#labs">Labs</a></li>
@@ -32,7 +32,6 @@ import {
         <h1>{person.name}</h1>
         <p class="headline">{person.headline}</p>
         <p class="summary">{person.summary}</p>
-        <p class="availability">{person.availability}</p>
         <div class="buttons">
           <a class="btn btn-primary" href="#work">Read the case studies</a>
           <a class="btn btn-ghost" href={person.linkedin}>LinkedIn</a>
