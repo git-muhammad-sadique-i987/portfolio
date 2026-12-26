@@ -72,6 +72,7 @@ section + section { border-top: 1px solid var(--rule); }
 .lead { color: var(--muted); margin: 0 0 24px; max-width: 760px; }
 
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 20px; }
+.cards-wide { grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); }
 .card { border: 1px solid var(--rule); border-top: 4px solid var(--navy); border-radius: 8px; padding: 20px; display: flex; flex-direction: column; background: #ffffff; }
 .card .context { color: var(--muted); font-size: 0.9rem; margin: 0 0 8px; }
 .card p { margin: 0 0 16px; }

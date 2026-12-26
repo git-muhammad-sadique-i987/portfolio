@@ -48,6 +48,13 @@ export const caseStudies: Item[] = [
     url: WIKI + 'When-One-Firewall-Carries-Every-Site-Firewall-HA-VPN-and-DR-BCP',
     tags: ['High availability', 'IPsec VPN', 'DR'],
   },
+  {
+    title: 'HVAC Cooling Fault that took The Entire Data Centre Down',
+    context: 'Production case study',
+    text: 'Every running cooling unit failed at the same moment. The cause was an AVR (Automatic Voltage Regulator) set about 10 volts too low. Generator running hours fell 73 percent in the year after the fix.',
+    url: WIKI + 'HVAC-Cooling-Fault-that-took-The-Entire-Data-Centre-Down',
+    tags: ['Root cause analysis', 'Power quality', 'Cooling'],
+  },
 ];
 
 export const engagements: Item[] = [
