@@ -13,6 +13,7 @@ export const person = {
     'and I write up how each piece of work was done.',
   availability: 'Available for remote work and consulting engagements',
   linkedin: 'https://www.linkedin.com/in/muhammad-sadique-i987/',
+  upwork: 'https://www.upwork.com/freelancers/~0139e15da62158ee43',
   github: 'https://github.com/git-muhammad-sadique-i987',
   wiki: WIKI + 'Welcome-to-My-GitHub-Wiki',
 };

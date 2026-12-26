@@ -94,7 +94,7 @@ section + section { border-top: 1px solid var(--rule); }
 .contact { background: var(--navy); color: #ffffff; }
 .contact h2 { color: #ffffff; }
 .contact p { color: var(--muted-on-navy); max-width: 640px; }
-.contact a.btn-ghost { margin-top: 8px; }
+.contact a.btn-primary { border: 2px solid var(--amber); }
 
 footer { background: var(--navy); color: var(--muted-on-navy); border-top: 1px solid rgba(255,255,255,0.12); font-size: 0.85rem; padding: 20px 0; }
 
